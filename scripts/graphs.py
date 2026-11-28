@@ -97,7 +97,7 @@ def line_graph(cal):
     avg = sum(totals) / len(totals)
     parts = [
         '<defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">'
-        '<stop offset="0" stop-color="#2f81f7" stop-opacity="0.35"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/>'
+        '<stop offset="0" stop-color="#2ea043" stop-opacity="0.35"/><stop offset="1" stop-color="#2ea043" stop-opacity="0"/>'
         '</linearGradient></defs>',
         '<style>.ln{stroke-dasharray:1;animation:draw 2.2s ease-out backwards}'
         '@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}'
@@ -116,7 +116,7 @@ def line_graph(cal):
         parts.append(f'<text x="{x:.1f}" y="{bottom+24}" font-family="{SANS}" font-size="11" fill="{MUTED}">{label}</text>')
     parts += [
         f'<path class="ar" d="{area}" fill="url(#fill)"/>',
-        f'<path class="ln" d="{line}" pathLength="1" fill="none" stroke="#58a6ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>',
+        f'<path class="ln" d="{line}" pathLength="1" fill="none" stroke="#3fb950" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>',
         f'<g class="pk"><circle cx="{px:.1f}" cy="{py:.1f}" r="9" fill="#f85149" opacity="0.18"/>'
         f'<circle cx="{px:.1f}" cy="{py:.1f}" r="4.5" fill="#f85149" stroke="{BG}" stroke-width="2"/></g>',
     ]

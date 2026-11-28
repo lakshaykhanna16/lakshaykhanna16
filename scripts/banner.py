@@ -25,8 +25,8 @@ for k in range(6):
     begin = k * 0.55
     signals.append(f'''<path d="{d}" class="route"/>
     <g opacity="0">
-      <circle r="7" fill="#58a6ff" opacity="0.25" filter="url(#blur)"/>
-      <circle r="2.8" fill="#a5d6ff"/>
+      <circle r="7" fill="#3fb950" opacity="0.25" filter="url(#blur)"/>
+      <circle r="2.8" fill="#7ee787"/>
       <animateMotion dur="3.3s" begin="{begin:.2f}s" repeatCount="indefinite" path="{d}"/>
       <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="3.3s" begin="{begin:.2f}s" repeatCount="indefinite"/>
     </g>''')
@@ -45,9 +45,9 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#161b22" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glowBlue" cx="80%" cy="58%" r="38%">
-      <stop offset="0" stop-color="#1f6feb" stop-opacity="0.13"/>
-      <stop offset="1" stop-color="#1f6feb" stop-opacity="0"/>
+    <radialGradient id="glowAccent" cx="80%" cy="58%" r="38%">
+      <stop offset="0" stop-color="#238636" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#238636" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowRed" cx="4%" cy="100%" r="40%">
       <stop offset="0" stop-color="#f85149" stop-opacity="0.10"/>
@@ -63,7 +63,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
   <g clip-path="url(#card)">
     <rect width="{W}" height="{H}" fill="#0d1117"/>
     <rect width="{W}" height="{H}" fill="url(#grid)"/>
-    <rect width="{W}" height="{H}" fill="url(#glowBlue)"/>
+    <rect width="{W}" height="{H}" fill="url(#glowAccent)"/>
     <rect width="{W}" height="{H}" fill="url(#glowRed)"/>
     <rect width="{W}" height="52" fill="#010409" fill-opacity="0.75"/>
     <line x1="0" y1="52" x2="{W}" y2="52" stroke="#21262d"/>
@@ -80,7 +80,7 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
     <rect x="638" y="174" width="30" height="6" rx="1" fill="#e6edf3">
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
     </rect>
-    <text x="64" y="232" font-size="23" fill="#58a6ff" textLength="560" lengthAdjust="spacingAndGlyphs">SDE &amp; AI Automation Intern @ Credifin</text>
+    <text x="64" y="232" font-size="23" fill="#3fb950" textLength="560" lengthAdjust="spacingAndGlyphs">SDE &amp; AI Automation Intern @ Credifin</text>
     <text x="64" y="270" font-size="19" fill="#8b949e" textLength="560" lengthAdjust="spacingAndGlyphs">B.Tech CSE (AI &amp; ML) · 1st year · DAVIET</text>
   </g>
 
